@@ -87,7 +87,7 @@ All three services must use the same `JWT_SECRET`.
 docker compose up -d
 ```
 
-This starts PostgreSQL, Redis, Zookeeper and Kafka. PostgreSQL credentials are read from `.env`.
+This starts PostgreSQL, Zookeeper and Kafka. PostgreSQL credentials are read from `.env`.
 
 ### 3. Run the services
 
