@@ -14,6 +14,7 @@ import org.springframework.stereotype.Service;
 import com.clinic.user_service.dto.UserResponse;
 import java.util.List;
 import java.util.stream.Collectors;
+import com.clinic.user_service.entity.Role;
 
 @Service
 @RequiredArgsConstructor
@@ -39,7 +40,7 @@ public class UserService {
                 .email(request.getEmail())
                 .fullName(request.getFullName())
                 .phoneNumber(request.getPhoneNumber())
-                .role(request.getRole())
+                .role(Role.PATIENT)
                 .build();
 
         userRepository.save(user);

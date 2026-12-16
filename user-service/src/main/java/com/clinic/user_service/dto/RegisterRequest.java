@@ -1,6 +1,5 @@
 package com.clinic.user_service.dto;
 
-import com.clinic.user_service.entity.Role;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
@@ -21,6 +20,4 @@ public class RegisterRequest {
     private String fullName;
 
     private String phoneNumber;
-
-    private Role role;
 }
