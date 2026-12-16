@@ -135,6 +135,8 @@ Send the token with every request:
 Authorization: Bearer <access_token>
 ```
 
+Public registration (`POST /api/auth/register`) always creates a `PATIENT`; other roles are not assignable through the public API.
+
 ## API Overview
 
 ### user-service (port 8081)
@@ -195,7 +197,7 @@ Each role is mapped to a fixed set of authorities (defined in `Role.java`). Endp
 
 ## Demo Users
 
-On first startup, `user-service` seeds demo users for local development:
+Demo users are created only when the `dev` profile is active (`SPRING_PROFILES_ACTIVE=dev` in `.env`). They are seeded on startup for local development:
 
 | Username | Password | Role |
 |---|---|---|
